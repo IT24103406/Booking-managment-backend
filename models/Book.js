@@ -1,5 +1,6 @@
 const mongoose = require('mongoose');
 
+// Define the Book schemas
 const bookSchema = new mongoose.Schema(
   {
     title: {
